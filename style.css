@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+.standingfan{
+    margin: 100px auto;
+    width: 200px;
+    height: 400px;
+    border: 2px;
+    display: flex;
+    margin: 100px auto;
+    justify-content: center;
+    background-color: rgb(172, 169, 166);
+    position: relative;
+}
+
+.circle{
+    width: 180px;
+    height: 180px;
+    border: 3px solid black;
+    border-radius: 50%;
+    background-color: white;
+    position: relative; 
+    margin-top: 10px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    animation: rotate 0.2s linear infinite;
+}
+
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }    
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.blade-1{
+    width: 11px;
+    height: 50px;
+    border: 12px;
+    position: absolute;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    margin: 52% auto;
+    align-items: center;
+    position: absolute;
+    border-radius: 50px;
+   
+
+}
+.blade-2{
+    height: 50px;
+    width: 10px;
+    background-color: black;
+    display: flex;
+    margin: 40px auto;
+    justify-content: center;
+    align-content: center;
+    position: absolute;
+    border-radius: 50px;
+}
+
+.box1{
+    height: 70px;
+    width: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-color: rgb(73, 67, 67);
+    margin: 190px auto;
+}
+
+.box2{
+    height: 50px;
+    width: 19px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-color: blue;
+    margin: 265px auto;
+    border-radius: 5px;
+}
+
+.btn3{
+    height: 50px;
+    width: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    margin:  320px auto;
+    background-color: rgb(62, 62, 73);
+    padding: 4px 30px;
+    
+}
+.btn3 button{
+    text-decoration: none;
+    color:white;
+    font-weight: 300;
+    background-color: blue;
+    padding: 10px;
+    border: none;
+    
+}
+
+.btn3 button a{
+    text-decoration: none;
+    color: white;
+}
+
+/* @keyframes standingfan{
+    transform: 
+} */
